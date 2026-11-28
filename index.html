@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natijalar</title>
+  <meta name="description" content="O'quvchilarimizning sertifikat natijalari: ball, daraja va asl e'lon postlari.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="#">
+      <span class="brand__mark" data-site="initials">UI</span>
+      <span class="brand__text">
+        <span class="brand__name" data-site="name">Ustoz Ismi</span>
+        <span class="brand__sub" data-site="subtitle">ACADEMY</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a class="nav__link is-active" href="#">Natijalar</a>
+      <a class="btn btn--light" data-href="managerUrl" href="#" target="_blank" rel="noopener"><span class="hide-sm">Menejerga yozish</span><span class="show-sm">Yozish</span> <span class="arr">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Natijalar</p>
+        <h1 class="hero__title"><span id="total">0</span> ta natija.</h1>
+        <p class="hero__lead">Sertifikat imtihonlari ballari. Qatordagi «E'lon ↗» — ustoz kanalidagi asl post: bosing va o'zingiz tekshiring.</p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+
+    <div class="wrap">
+      <div class="card levels">
+        <div class="levels__head">
+          <h2 class="h3">Qaysi darajaga yetishdi</h2>
+          <span class="muted">Har imtihon o'z ballida</span>
+        </div>
+        <div class="levels__grid" id="levels"></div>
+        <p class="footnote">Ball oralig'i: shu darajani olganlarning eng past va eng yuqori bali. Har bir natija pastdagi ro'yxatda.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DURATION -->
+  <section class="band">
+    <div class="wrap">
+      <p class="eyebrow">Qancha vaqt ketadi</p>
+      <h2 class="h2">Natija qayerdan boshlaganingizga bog'liq</h2>
+      <p class="sub">Muddat — natijaga qancha vaqtda kelingani, e'lon postidagidek.</p>
+      <div class="dur" id="durations"></div>
+    </div>
+  </section>
+
+  <!-- TABLE -->
+  <section class="list" id="royxat">
+    <div class="wrap">
+      <p class="eyebrow">Barcha natijalar</p>
+      <h2 class="h2">Ro'yxat va asl postlar</h2>
+
+      <div class="filters">
+        <div class="fgroup"><span class="flabel">Imtihon</span><div class="chips" data-filter="exam"></div></div>
+        <div class="fgroup"><span class="flabel">Daraja</span><div class="chips" data-filter="level"></div></div>
+        <div class="fgroup"><span class="flabel">Muddat</span><div class="chips" data-filter="duration"></div></div>
+      </div>
+
+      <p class="count"><strong id="shown">0</strong> ta natija</p>
+
+      <div class="table">
+        <div class="tr th">
+          <span>Daraja</span><span>Ism</span><span>Imtihon</span><span>Kurs</span><span>Muddat</span><span>Ball</span><span>%</span><span>Post</span>
+        </div>
+        <div id="rows"></div>
+        <p class="empty" id="empty" hidden>Bu filtrlar bo'yicha natija yo'q.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cta">
+      <h2 class="cta__title">Keyingi e'lon —<br>sizning natijangiz</h2>
+      <p class="cta__text">Menejerimga yozing — darajangizni aniqlab, qaysi yo'l tezroq olib borishini aytadi.</p>
+      <div class="cta__btns">
+        <a class="btn btn--light" data-href="managerUrl" href="#" target="_blank" rel="noopener">Menejerga yozish <span class="arr">↗</span></a>
+        <a class="btn btn--ghost" href="#royxat">Natijalarni ko'rish</a>
+      </div>
+    </div>
+
+    <div class="foot__grid">
+      <div>
+        <span class="brand__mark brand__mark--lg" data-site="initials">UI</span>
+        <p class="foot__eyebrow"><span data-site="name"></span> · <span data-site="subtitle"></span></p>
+        <p class="foot__desc" data-site="description"></p>
+      </div>
+      <div>
+        <p class="foot__h">Sahifalar</p>
+        <a class="foot__a" href="#">Natijalar</a>
+      </div>
+      <div>
+        <p class="foot__h">Aloqa</p>
+        <a class="foot__a" data-href="managerUrl" target="_blank" rel="noopener" href="#"><span data-site="managerHandle"></span> — yozilish</a>
+        <a class="foot__a" data-href="channelUrl" target="_blank" rel="noopener" href="#">Kanal: <span data-site="channelHandle"></span></a>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span data-site="year"></span> <span data-site="name"></span> · <span data-site="subtitle"></span></span>
+      <span data-site="tagline"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
